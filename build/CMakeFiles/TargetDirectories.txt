@@ -1,0 +1,5 @@
+/home/tmamine/Desktop/projects/cachelab/build/CMakeFiles/cachelab.dir
+/home/tmamine/Desktop/projects/cachelab/build/CMakeFiles/test_address.dir
+/home/tmamine/Desktop/projects/cachelab/build/CMakeFiles/test.dir
+/home/tmamine/Desktop/projects/cachelab/build/CMakeFiles/edit_cache.dir
+/home/tmamine/Desktop/projects/cachelab/build/CMakeFiles/rebuild_cache.dir

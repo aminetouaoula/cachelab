@@ -1,0 +1,19 @@
+Start testing: Dec 08 07:41 CET
+----------------------------------------------------------
+1/1 Testing: test_address
+1/1 Test: test_address
+Command: "/home/tmamine/Desktop/projects/cachelab/build/test_address"
+Directory: /home/tmamine/Desktop/projects/cachelab/build
+"test_address" start time: Dec 08 07:41 CET
+Output:
+----------------------------------------------------------
+all address tests passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"test_address" end time: Dec 08 07:41 CET
+"test_address" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 08 07:41 CET

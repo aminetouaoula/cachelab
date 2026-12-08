@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/tmamine/Desktop/projects/cachelab/build",
+  "command": "/usr/bin/c++  -I/home/tmamine/Desktop/projects/cachelab/include -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles/cachelab.dir/src/main.cpp.o -c /home/tmamine/Desktop/projects/cachelab/src/main.cpp",
+  "file": "/home/tmamine/Desktop/projects/cachelab/src/main.cpp",
+  "output": "CMakeFiles/cachelab.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/tmamine/Desktop/projects/cachelab/build",
+  "command": "/usr/bin/c++  -I/home/tmamine/Desktop/projects/cachelab/include -std=gnu++17 -o CMakeFiles/test_address.dir/tests/test_address.cpp.o -c /home/tmamine/Desktop/projects/cachelab/tests/test_address.cpp",
+  "file": "/home/tmamine/Desktop/projects/cachelab/tests/test_address.cpp",
+  "output": "CMakeFiles/test_address.dir/tests/test_address.cpp.o"
+}
+]
